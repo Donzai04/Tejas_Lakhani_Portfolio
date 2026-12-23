@@ -1,20 +1,118 @@
-<div style="font-family: Arial,sans-serif; background: #092b40; color: #ffffff; padding: 25px 30px; border-radius: 12px;">
-<div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px;"><!-- LEFT: PROFESSIONAL IDENTITY -->
-<div style="flex: 2 1 400px;">
-<p style="color: #81d4b0; font-size: 12px; letter-spacing: 2px; margin: 0 0 10px 0;">SERVICENOW FUNCTIONAL CONSULTING</p>
-<h1 style="color: #ffffff; font-size: 30px; margin: 0 0 8px 0;">TEJAS LAKHANI</h1>
-<h3 style="color: #81d4b0; font-size: 17px; margin: 0 0 12px 0;">ServiceNow Functional Consultant</h3>
-<p style="color: #d7e8ef; font-size: 14px; line-height: 1.6; margin: 0;">Transforming Business Requirements into Scalable ServiceNow Solutions.</p>
-</div>
-<!-- RIGHT: CONTACT INFORMATION -->
-<div style="flex: 1 1 280px; background: #16445a; padding: 15px 20px; border-left: 4px solid #81d4b0; border-radius: 8px;"><!-- PHONE -->
-<p style="color: #ffffff; margin: 8px 0; line-height: 1.5;"><strong>Phone:</strong> <a style="color: #ffffff; text-decoration: none;" href="tel:+919700118228"> +91 97001 18228 </a></p>
-<!-- EMAIL -->
-<p style="color: #ffffff; margin: 8px 0; line-height: 1.5;"><strong>Email:</strong> <a style="color: #ffffff; text-decoration: none;" href="mailto:lakhani.tejas@yahoo.com"> lakhani.tejas@yahoo.com </a></p>
-<!-- LINKEDIN -->
-<p style="color: #ffffff; margin: 8px 0; line-height: 1.5;"><strong>LinkedIn:</strong> <a style="color: #81d4b0; font-weight: bold; text-decoration: underline;" href="https://www.linkedin.com/in/tejaslakhani2204" target="_blank" rel="noopener noreferrer"> Connect on LinkedIn ↗ </a></p>
-<!-- LOCATION -->
-<p style="color: #ffffff; margin: 8px 0; line-height: 1.5;"><strong>Location:</strong> Pune, Maharashtra, India</p>
-</div>
-</div>
-</div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tejas Lakhani | Consulting Hub</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f1f5f9;
+      color: #0f172a;
+    }
+    .topbar {
+      background: #092b40;
+      color: #ffffff;
+      padding: 14px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand { font-size: 16px; font-weight: bold; }
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .tab-btn {
+      background: transparent;
+      border: 1px solid transparent;
+      color: #d7e8ef;
+      padding: 8px 14px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    .tab-btn.active, .tab-btn:hover {
+      background: #16445a;
+      color: #81d4b0;
+      border-color: #81d4b0;
+    }
+    .container {
+      width: 100%;
+      max-width: 1400px;
+      margin: 24px auto;
+      padding: 0 24px;
+    }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+    .card {
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 24px;
+      margin-top: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="brand">Tejas Lakhani | Consulting Hub</div>
+    <nav class="tabs">
+      <button class="tab-btn active" onclick="openTab(event, 'about')">About Me</button>
+      <button class="tab-btn" onclick="openTab(event, 'consulting')">Consulting Overview</button>
+      <button class="tab-btn" onclick="openTab(event, 'itsm')">ITSM Solutions</button>
+      <button class="tab-btn" onclick="openTab(event, 'workplace')">Workplace Services</button>
+      <button class="tab-btn" onclick="openTab(event, 'hrsd')">HR Service Delivery</button>
+      <button class="tab-btn" onclick="openTab(event, 'architecture')">Solution Architecture</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- TAB 1: ABOUT ME -->
+    <section id="about" class="tab-panel active">
+      <!-- YOUR EXISTING HERO BANNER -->
+      <div style="font-family: Arial,sans-serif; background: #092b40; color: #ffffff; padding: 25px 30px; border-radius: 12px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px;">
+          <div style="flex: 2 1 400px;">
+            <p style="color: #81d4b0; font-size: 12px; letter-spacing: 2px; margin: 0 0 10px 0;">SERVICENOW FUNCTIONAL CONSULTING</p>
+            <h1 style="color: #ffffff; font-size: 30px; margin: 0 0 8px 0;">TEJAS LAKHANI</h1>
+            <h3 style="color: #81d4b0; font-size: 17px; margin: 0 0 12px 0;">ServiceNow Functional Consultant</h3>
+            <p style="color: #d7e8ef; font-size: 14px; line-height: 1.6; margin: 0;">Transforming Business Requirements into Scalable ServiceNow Solutions.</p>
+          </div>
+          <div style="flex: 1 1 280px; background: #16445a; padding: 15px 20px; border-left: 4px solid #81d4b0; border-radius: 8px;">
+            <p style="color: #ffffff; margin: 8px 0; line-height: 1.5;"><strong>Phone:</strong> <a style="color: #ffffff; text-decoration: none;" href="tel:+919700118228">+91 97001 18228</a></p>
+            <p style="color: #ffffff; margin: 8px 0; line-height: 1.5;"><strong>Email:</strong> <a style="color: #ffffff; text-decoration: none;" href="mailto:lakhani.tejas@yahoo.com">lakhani.tejas@yahoo.com</a></p>
+            <p style="color: #ffffff; margin: 8px 0; line-height: 1.5;"><strong>LinkedIn:</strong> <a style="color: #81d4b0; font-weight: bold; text-decoration: underline;" href="https://www.linkedin.com/in/tejaslakhani2204" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a></p>
+            <p style="color: #ffffff; margin: 8px 0; line-height: 1.5;"><strong>Location:</strong> Pune, Maharashtra, India</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Paste Certifications & Experience HTML here -->
+      <div class="card">Paste your Certifications &amp; Experience HTML here.</div>
+    </section>
+
+    <!-- OTHER TABS -->
+    <section id="consulting" class="tab-panel"><div class="card">Paste Consulting Overview HTML here.</div></section>
+    <section id="itsm" class="tab-panel"><div class="card">Paste ITSM Solutions HTML here.</div></section>
+    <section id="workplace" class="tab-panel"><div class="card">Paste Workplace Services HTML here.</div></section>
+    <section id="hrsd" class="tab-panel"><div class="card">Paste HR Service Delivery HTML here.</div></section>
+    <section id="architecture" class="tab-panel"><div class="card">Paste Solution Architecture HTML here.</div></section>
+  </main>
+
+  <script>
+    function openTab(evt, tabId) {
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.getElementById(tabId).classList.add('active');
+      evt.currentTarget.classList.add('active');
+    }
+  </script>
+</body>
+</html>
