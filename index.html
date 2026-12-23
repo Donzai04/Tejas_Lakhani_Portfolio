@@ -1,9 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
+
+<!-- HEADER -->
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tejas Lakhani | Consulting Hub</title>
+  <title>Tejas Lakhani | Business Analyst / Consultant</title>
   <style>
     * { box-sizing: border-box; }
     body {
@@ -44,39 +47,46 @@
     }
     .container {
       width: 100%;
-      max-width: 1400px;
-      margin: 24px auto;
-      padding: 0 24px;
+      max-width: none;
+      margin: 0;
+      padding: 20px 28px;
     }
     .tab-panel { display: none; }
     .tab-panel.active { display: block; }
+    .section-gap { margin-top: 20px; }
     .card {
       background: #ffffff;
       border-radius: 12px;
       padding: 24px;
-      margin-top: 20px;
       box-shadow: 0 2px 8px rgba(0,0,0,0.06);
     }
   </style>
 </head>
+
+
+<!-- BODY -->
+
 <body>
 
+  <!-- TITLE -->
+
   <header class="topbar">
-    <div class="brand">Tejas Lakhani | Consulting Hub</div>
-    <nav class="tabs">
-      <button class="tab-btn active" onclick="openTab(event, 'about')">About Me</button>
-      <button class="tab-btn" onclick="openTab(event, 'consulting')">Consulting Overview</button>
-      <button class="tab-btn" onclick="openTab(event, 'itsm')">ITSM Solutions</button>
-      <button class="tab-btn" onclick="openTab(event, 'workplace')">Workplace Services</button>
-      <button class="tab-btn" onclick="openTab(event, 'hrsd')">HR Service Delivery</button>
-      <button class="tab-btn" onclick="openTab(event, 'architecture')">Solution Architecture</button>
+    <div class="brand">Tejas Lakhani | Business Analyst / Consultant</div>
+    <nav class="tabs" role="tablist">
+      <button type="button" class="tab-btn active" role="tab" aria-selected="true" onclick="openTab(event, 'about')">About Me</button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" onclick="openTab(event, 'consulting')">Consulting Overview</button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" onclick="openTab(event, 'itsm')">ITSM Solutions</button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" onclick="openTab(event, 'workplace')">Workplace Services</button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" onclick="openTab(event, 'hrsd')">HR Service Delivery</button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" onclick="openTab(event, 'architecture')">Solution Architecture</button>
     </nav>
   </header>
 
   <main class="container">
+    
     <!-- TAB 1: ABOUT ME -->
-    <section id="about" class="tab-panel active">
-      <!-- YOUR EXISTING HERO BANNER -->
+    <section id="about" class="tab-panel active" role="tabpanel">
+      <!-- HERO BANNER -->
       <div style="font-family: Arial,sans-serif; background: #092b40; color: #ffffff; padding: 25px 30px; border-radius: 12px;">
         <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px;">
           <div style="flex: 2 1 400px;">
@@ -94,24 +104,282 @@
         </div>
       </div>
 
-      <!-- Paste Certifications & Experience HTML here -->
-      <div class="card">Paste your Certifications &amp; Experience HTML here.</div>
+      <!-- CERTIFICATIONS -->
+      <div class="section-gap" style="font-family: Arial,sans-serif; background: #f4f8fa; padding: 25px; border-radius: 12px;">
+        <h2 style="color: #092b40;">Professional Certifications &amp; Accreditations</h2>
+        <p style="color: #64748b;">ServiceNow credentials across mainline certification, micro-certifications, and professional accreditations. Continuous learning across ServiceNow products and solutions.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; align-items: stretch;">
+          <div style="background: #ffffff; padding: 18px; border-top: 5px solid #27ae60; border-radius: 10px; flex: 1 1 220px;">
+            <h3 style="color: #092b40;">Mainline Certification</h3>
+            <p><strong>ServiceNow Certified System Administrator (CSA)</strong></p>
+            <p style="color: #16866b;">✔ Certified</p>
+            <p style="color: #64748b;">Issued: March 22, 2026</p>
+          </div>
+          <div style="background: #ffffff; padding: 18px; border-top: 5px solid #3498db; border-radius: 10px; flex: 1 1 220px;">
+            <h3 style="color: #092b40;">Professional Accreditations</h3>
+            <p>Workplace Service Delivery Accreditation</p>
+            <p>Health and Safety Implementation Bootcamp Accreditation</p>
+            <p>Delivery Accreditation - Workplace Service Delivery</p>
+            <p>Now Assist for Strategic Portfolio Management (SPM)</p>
+            <p>RiseUp with ServiceNow Bootcamp Accreditation</p>
+          </div>
+          <div style="background: #ffffff; padding: 18px; border-top: 5px solid #9b59b6; border-radius: 10px; flex: 1 1 220px;">
+            <h3 style="color: #092b40;">Micro-Certifications</h3>
+            <p>Welcome to ServiceNow</p>
+            <p>Platform Analytics (PA) Fundamentals</p>
+            <p>Automated Test Framework (ATF)</p>
+            <p>Agentic AI Executive</p>
+            <p>Agentic AI</p>
+            <p>CMDB Health</p>
+          </div>
+          <div style="background: #ffffff; padding: 18px; border-top: 5px solid #e67e22; border-radius: 10px; flex: 1 1 220px;">
+            <h3 style="color: #092b40;">Certifications &amp; Learning In Progress</h3>
+            <p>Certified Implementation Specialist &ndash; Human Resources (CIS-HR)</p>
+            <p>Certified Implementation Specialist &ndash; IT Service Management (CIS-ITSM)</p>
+            <p>Certified Implementation Specialist &ndash; Data Foundations (CMDB and CSDM)</p>
+            <p>Business Process Consultant (BPC) Best Practices for Implementation</p>
+            <p>Certified Implementation Specialist - Platform Analytics (CIS-PA)</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROFESSIONAL EXPERIENCE -->
+      <div class="section-gap" style="font-family: Arial,sans-serif; background: #f4f8fa; padding: 25px; border-radius: 12px;">
+        <h2 style="color: #092b40;">Professional Experience</h2>
+        <p style="color: #64748b;">12+ years of IT experience spanning ServiceNow functional consulting, business analysis, Power BI reporting, and technical documentation.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; align-items: stretch;">
+          <div style="background: #ffffff; padding: 18px; border-top: 5px solid #27ae60; border-radius: 10px; flex: 1 1 190px;">
+            <h3 style="color: #092b40;">HCLTech</h3>
+            <p style="color: #16866b;"><strong>Subject Matter Expert</strong></p>
+            <p style="color: #64748b;">2026 - Present</p>
+            <p>ServiceNow Functional Consulting</p>
+            <p>ITSM &amp; HRSD Solutions</p>
+            <p>Requirements &amp; Solution Design</p>
+            <p>Implementation Delivery</p>
+          </div>
+          <div style="background: #ffffff; padding: 18px; border-top: 5px solid #3498db; border-radius: 10px; flex: 1 1 190px;">
+            <h3 style="color: #092b40;">Atos</h3>
+            <p style="color: #16866b;"><strong>Consultant / Business Analyst</strong></p>
+            <p style="color: #64748b;">Jun 2023 - Aug 2026 (3 Years 2 Months)</p>
+            <p>ServiceNow ITSM Implementation</p>
+            <p>Power BI Dashboard Design &amp; Development</p>
+            <p>Microsoft Fabric Data Architecture &amp; Modeling</p>
+            <p>Incident &amp; SLA Management</p>
+            <p>ATF Automation</p>
+          </div>
+          <div style="background: #ffffff; padding: 18px; border-top: 5px solid #9b59b6; border-radius: 10px; flex: 1 1 190px;">
+            <h3 style="color: #092b40;">Capgemini</h3>
+            <p style="color: #16866b;"><strong>Business Analyst / Consultant</strong></p>
+            <p style="color: #64748b;">Jun 2018 - Dec 2021 (3 Years 6 Months)</p>
+            <p>ServiceNow ITSM</p>
+            <p>Power BI Dashboard Design &amp; Development</p>
+            <p>Business Requirements</p>
+            <p>Technical Documentation</p>
+          </div>
+          <div style="background: #ffffff; padding: 18px; border-top: 5px solid #16a085; border-radius: 10px; flex: 1 1 190px;">
+            <h3 style="color: #092b40;">FIS</h3>
+            <p style="color: #16866b;"><strong>Technical Writer</strong></p>
+            <p style="color: #64748b;">Jan 2017 - Jun 2018 (1 Year 5 Months)</p>
+            <p>Software Documentation</p>
+            <p>User Guides &amp; Release Notes</p>
+            <p>Agile Collaboration</p>
+            <p>Technical Communication</p>
+          </div>
+          <div style="background: #ffffff; padding: 18px; border-top: 5px solid #e67e22; border-radius: 10px; flex: 1 1 190px;">
+            <h3 style="color: #092b40;">GGS Information Services</h3>
+            <p style="color: #16866b;"><strong>Technical Writer</strong></p>
+            <p style="color: #64748b;">May 2016 - Jan 2017 (8 Months)</p>
+            <p>Automotive Documentation</p>
+            <p>Service &amp; Workshop Manuals</p>
+            <p>Technical Content Management</p>
+            <p>Customer Collaboration</p>
+          </div>
+          <div style="background: #ffffff; padding: 18px; border-top: 5px solid #f2c811; border-radius: 10px; flex: 1 1 190px;">
+            <h3 style="color: #092b40;">Lionbridge Technologies</h3>
+            <p style="color: #16866b;"><strong>Technical Author</strong></p>
+            <p style="color: #64748b;">Mar 2013 - Apr 2016 (3 Years 1 Month)</p>
+            <p>Aerospace Documentation</p>
+            <p>Technical Manual Development</p>
+            <p>Quality Assurance</p>
+            <p>Process Improvement</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CONSULTING EXPERTISE -->
+      <div class="section-gap" style="font-family: Arial,sans-serif; padding: 25px; background: #f4f8fa; border-radius: 12px;">
+        <h2 style="color: #092b40;">My ServiceNow Consulting Expertise</h2>
+        <p style="color: #64748b;">Delivering business-focused solutions through functional consulting, platform configuration, analytics, and quality assurance.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; align-items: stretch;">
+          <div style="background: #ffffff; padding: 18px; border-top: 5px solid #27ae60; border-radius: 10px; flex: 1 1 190px;">
+            <h3 style="color: #092b40;">ITSM</h3>
+            <p>Incident Management</p>
+            <p>Problem Management</p>
+            <p>Change Enablement</p>
+            <p>Service Request Management</p>
+            <p>SLA Management</p>
+          </div>
+          <div style="background: #ffffff; padding: 18px; border-top: 5px solid #16a085; border-radius: 10px; flex: 1 1 190px;">
+            <h3 style="color: #092b40;">WSD</h3>
+            <p>Workplace Reservations</p>
+            <p>Indoor Mapping</p>
+            <p>Location Management</p>
+            <p>Workplace Service Requests</p>
+            <p>Employee Experience</p>
+          </div>
+          <div style="background: #ffffff; padding: 18px; border-top: 5px solid #9b59b6; border-radius: 10px; flex: 1 1 190px;">
+            <h3 style="color: #092b40;">HRSD</h3>
+            <p>HR Case Management</p>
+            <p>Employee Center</p>
+            <p>HR Lifecycle Events</p>
+            <p>HR Service Catalog</p>
+            <p>Employee Document Management (EDM)</p>
+          </div>
+          <div style="background: #ffffff; padding: 18px; border-top: 5px solid #3498db; border-radius: 10px; flex: 1 1 190px;">
+            <h3 style="color: #092b40;">Analytics &amp; Reporting</h3>
+            <p>ServiceNow Reporting</p>
+            <p>Performance Analytics</p>
+            <p>Microsoft Power BI</p>
+            <p>KPI Dashboards</p>
+            <p>Business Insights</p>
+          </div>
+          <div style="background: #ffffff; padding: 18px; border-top: 5px solid #e67e22; border-radius: 10px; flex: 1 1 190px;">
+            <h3 style="color: #092b40;">Testing &amp; Quality</h3>
+            <p>Automated Test Framework (ATF)</p>
+            <p>Functional Testing</p>
+            <p>Regression Testing</p>
+            <p>User Acceptance Testing</p>
+            <p>Test Scenario Design</p>
+          </div>
+          <div style="background: #ffffff; padding: 18px; border-top: 5px solid #f2c811; border-radius: 10px; flex: 1 1 190px;">
+            <h3 style="color: #092b40;">Functional Consulting</h3>
+            <p>Business Requirements Gathering</p>
+            <p>Gap Analysis</p>
+            <p>Solution Design</p>
+            <p>Process Mapping</p>
+            <p>Implementation Planning</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CONSULTING METHODOLOGY -->
+      <div class="section-gap" style="font-family: Arial,sans-serif; background: #f4f8fa; padding: 25px; border-radius: 12px;">
+        <h2 style="color: #092b40; margin-bottom: 8px;">My ServiceNow Consulting Methodology</h2>
+        <p style="color: #64748b; font-size: 14px;">A structured, business-driven approach to delivering scalable ServiceNow solutions.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 15px; margin-top: 25px; align-items: stretch;">
+          <div style="background: #092b40; color: white; padding: 20px; border-radius: 10px; flex: 1 1 220px;">
+            <h2 style="color: #81d4b0;">01</h2>
+            <h3 style="color: white;">Discover</h3>
+            <p>Stakeholder Workshops</p>
+            <p>Requirement Gathering</p>
+            <p>Business Objectives</p>
+            <hr>
+            <p style="color: #81d4b0;">Deliverable: Business Requirements Document (BRD)</p>
+          </div>
+          <div style="background: #123c52; color: white; padding: 20px; border-radius: 10px; flex: 1 1 220px;">
+            <h2 style="color: #81d4b0;">02</h2>
+            <h3 style="color: white;">Analyze</h3>
+            <p>AS-IS Process Analysis</p>
+            <p>Fit-Gap Assessment</p>
+            <p>Process Optimization</p>
+            <hr>
+            <p style="color: #81d4b0;">Deliverable: Gap Analysis</p>
+          </div>
+          <div style="background: #18536a; color: white; padding: 20px; border-radius: 10px; flex: 1 1 220px;">
+            <h2 style="color: #81d4b0;">03</h2>
+            <h3 style="color: white;">Design</h3>
+            <p>TO-BE Process Design</p>
+            <p>Functional Specifications</p>
+            <p>Solution Architecture</p>
+            <hr>
+            <p style="color: #81d4b0;">Deliverable: Functional Design Document (FDD)</p>
+          </div>
+          <div style="background: #20647a; color: white; padding: 20px; border-radius: 10px; flex: 1 1 220px;">
+            <h2 style="color: #81d4b0;">04</h2>
+            <h3 style="color: white;">Configure</h3>
+            <p>ServiceNow Configuration</p>
+            <p>Flow Designer</p>
+            <p>Catalog &amp; Business Rules</p>
+            <hr>
+            <p style="color: #81d4b0;">Deliverable: Configured Solution</p>
+          </div>
+          <div style="background: #187e78; color: white; padding: 20px; border-radius: 10px; flex: 1 1 220px;">
+            <h2 style="color: #b9ffe1;">05</h2>
+            <h3 style="color: white;">Test</h3>
+            <p>Functional Testing</p>
+            <p>Automated Test Framework</p>
+            <p>UAT &amp; Regression Testing</p>
+            <hr>
+            <p style="color: #b9ffe1;">Deliverable: Test Sign-off</p>
+          </div>
+          <div style="background: #176b55; color: white; padding: 20px; border-radius: 10px; flex: 1 1 220px;">
+            <h2 style="color: #b9ffe1;">06</h2>
+            <h3 style="color: white;">Deploy</h3>
+            <p>Deployment Planning</p>
+            <p>Knowledge Transfer</p>
+            <p>Hypercare Support</p>
+            <hr>
+            <p style="color: #b9ffe1;">Deliverable: Go-Live &amp; Handover</p>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- OTHER TABS -->
-    <section id="consulting" class="tab-panel"><div class="card">Paste Consulting Overview HTML here.</div></section>
-    <section id="itsm" class="tab-panel"><div class="card">Paste ITSM Solutions HTML here.</div></section>
-    <section id="workplace" class="tab-panel"><div class="card">Paste Workplace Services HTML here.</div></section>
-    <section id="hrsd" class="tab-panel"><div class="card">Paste HR Service Delivery HTML here.</div></section>
-    <section id="architecture" class="tab-panel"><div class="card">Paste Solution Architecture HTML here.</div></section>
+    <!-- Consulting Overview -->
+    <section id="consulting" class="tab-panel" role="tabpanel">
+      <div class="card">
+        <h2 style="color: #092b40;">Consulting Overview</h2>
+        <p style="color: #64748b;">Paste your Consulting Overview HTML here.</p>
+      </div>
+
+
+    <!-- ITSM Solutions -->
+    </section>
+    <section id="itsm" class="tab-panel" role="tabpanel">
+      <div class="card">
+        <h2 style="color: #092b40;">ITSM Solutions</h2>
+        <p style="color: #64748b;">Paste your ITSM Solutions HTML here.</p>
+      </div>
+    </section>
+
+    <!-- Workplace Services -->
+    <section id="workplace" class="tab-panel" role="tabpanel">
+      <div class="card">
+        <h2 style="color: #092b40;">Workplace Services</h2>
+        <p style="color: #64748b;">Paste your Workplace Services HTML here.</p>
+      </div>
+    </section>
+
+    <!-- HR Service Delivery -->
+    <section id="hrsd" class="tab-panel" role="tabpanel">
+      <div class="card">
+        <h2 style="color: #092b40;">HR Service Delivery</h2>
+        <p style="color: #64748b;">Paste your HR Service Delivery HTML here.</p>
+      </div>
+    </section>
+
+
+    <!-- Solution Architecture -->
+    <section id="architecture" class="tab-panel" role="tabpanel">
+      <div class="card">
+        <h2 style="color: #092b40;">Solution Architecture</h2>
+        <p style="color: #64748b;">Paste your Solution Architecture HTML here.</p>
+      </div>
+    </section>
+
+
   </main>
 
   <script>
     function openTab(evt, tabId) {
       document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
-      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(b => {
+        b.classList.remove('active');
+        b.setAttribute('aria-selected', 'false');
+      });
       document.getElementById(tabId).classList.add('active');
       evt.currentTarget.classList.add('active');
+      evt.currentTarget.setAttribute('aria-selected', 'true');
     }
   </script>
 </body>
