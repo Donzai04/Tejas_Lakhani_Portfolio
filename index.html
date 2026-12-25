@@ -83,31 +83,81 @@
       <button type="button" class="tab-btn" role="tab" aria-selected="false" onclick="openTab(event, 'itsm')">ITSM Solutions</button>
       <button type="button" class="tab-btn" role="tab" aria-selected="false" onclick="openTab(event, 'workplace')">Workplace Services</button>
       <button type="button" class="tab-btn" role="tab" aria-selected="false" onclick="openTab(event, 'hrsd')">HR Service Delivery</button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" onclick="openTab(event, 'reporting')">Reporting & Analytics</button>
       <button type="button" class="tab-btn" role="tab" aria-selected="false" onclick="openTab(event, 'architecture')">Solution Architecture</button>
     </nav>
   </header>
 
   <main class="container">
     <!-- TAB 1: About Me -->
-    <section id="about" class="tab-panel active" role="tabpanel">
-      <!-- Hero Banner -->
-      <div style="font-family: Arial, sans-serif; background: #092b40; color: #ffffff; padding: 25px 30px; border-radius: 12px;">
-        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px;">
-          <div style="flex: 2 1 400px;">
-            <p style="color: #81d4b0; font-size: 12px; letter-spacing: 2px; margin: 0 0 10px 0;">SERVICENOW FUNCTIONAL CONSULTING</p>
-            <h1 style="color: #ffffff; font-size: 30px; margin: 0 0 8px 0;">TEJAS LAKHANI</h1>
-            <h3 style="color: #81d4b0; font-size: 17px; margin: 0 0 12px 0;">ServiceNow Functional Consultant</h3>
-            <p style="color: #d7e8ef; font-size: 14px; line-height: 1.6; margin: 0;">Transforming Business Requirements into Scalable ServiceNow Solutions.</p>
+
+    <!-- Hero Banner -->
+  <section id="about" class="tab-panel active" role="tabpanel">
+   
+<div class="hero-banner" style="background: #0d2f3f; padding: 20px; border-radius: 10px; font-family: Arial, sans-serif;">
+  <table style="width: 100%; border-collapse: collapse; border: 0;">
+    <tbody>
+      <tr>
+        <!-- COLUMN 1: PROFILE PHOTO -->
+        <td style="width: 126px; vertical-align: middle; padding-right: 16px; border: 0;">
+          <img
+            src="https://drive.google.com/thumbnail?id=1MU58nr9wymGNgne6IL6Kv_nO2ubFJC5z&sz=w1000"
+            alt="Profile Photo"
+            style="width: 110px; height: 110px; border-radius: 50%; object-fit: cover; border: 4px solid #81d4b0; display: block;"
+          />
+        </td>
+
+        <!-- COLUMN 2: PROFESSIONAL IDENTITY -->
+        <td style="vertical-align: middle; padding-left: 0; padding-right: 20px; border: 0;">
+          <p style="color: #81d4b0; font-size: 12px; letter-spacing: 2px; margin: 0 0 10px 0; text-transform: uppercase;">
+            ServiceNow Functional Consulting
+          </p>
+          <h1 style="color: #ffffff; font-size: 30px; margin: 0 0 8px 0; line-height: 1.2;">
+            TEJAS LAKHANI
+          </h1>
+          <h3 style="color: #81d4b0; font-size: 17px; margin: 0 0 12px 0; font-weight: 600;">
+            ServiceNow Functional Consultant
+          </h3>
+          <p style="color: #d7e8ef; font-size: 14px; line-height: 1.6; margin: 0;">
+            Transforming Business Requirements into Scalable ServiceNow Solutions.
+          </p>
+        </td>
+
+        <!-- COLUMN 3: CONTACT INFORMATION -->
+        <td style="width: 35%; vertical-align: middle; border: 0;">
+          <div style="background: #16445a; padding: 12px 18px; border-left: 4px solid #81d4b0; border-radius: 8px;">
+            <p style="color: #ffffff; margin: 6px 0; font-size: 14px;">
+              <strong>Phone:</strong>
+              <a href="tel:+919700118228" style="color: #ffffff; text-decoration: none;">+91 97001 18228</a>
+            </p>
+            <p style="color: #ffffff; margin: 6px 0; font-size: 14px;">
+              <strong>Email:</strong>
+              <a href="mailto:lakhani.tejas@yahoo.com" style="color: #ffffff; text-decoration: none;">lakhani.tejas@yahoo.com</a>
+            </p>
+            <p style="color: #ffffff; margin: 6px 0; font-size: 14px;">
+              <strong>LinkedIn:</strong>
+              <a href="https://www.linkedin.com/in/tejaslakhani2204" target="_blank" rel="noopener noreferrer" style="color: #81d4b0; font-weight: bold; text-decoration: none;">
+                Connect on LinkedIn &#8599;
+              </a>
+            </p>
+            <p style="color: #ffffff; margin: 6px 0; font-size: 14px;">
+              <strong>Power BI Portfolio:</strong>
+              <a href="https://mavenshowcase.com/profile/7811b340-80c1-70f6-1757-623aa9c13824" target="_blank" rel="noopener noreferrer" style="color: #81d4b0; font-weight: bold; text-decoration: none;">
+                Explore My Projects &#8599;
+              </a>
+            </p>
+            <p style="color: #ffffff; margin: 6px 0; font-size: 14px;">
+              <strong>Location:</strong> Pune, Maharashtra, India
+            </p>
           </div>
-          <div style="flex: 1 1 280px; background: #16445a; padding: 15px 20px; border-left: 4px solid #81d4b0; border-radius: 8px;">
-            <p style="color: #ffffff; margin: 8px 0; line-height: 1.5;"><strong>Phone:</strong> <a style="color: #ffffff; text-decoration: none;" href="tel:+919700118228">+91 97001 18228</a></p>
-            <p style="color: #ffffff; margin: 8px 0; line-height: 1.5;"><strong>Email:</strong> <a style="color: #ffffff; text-decoration: none;" href="mailto:lakhani.tejas@yahoo.com">lakhani.tejas@yahoo.com</a></p>
-            <p style="color: #ffffff; margin: 8px 0; line-height: 1.5;"><strong>LinkedIn:</strong> <a style="color: #81d4b0; font-weight: bold; text-decoration: underline;" href="https://www.linkedin.com/in/tejaslakhani2204" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a></p>
-            <p style="color: #ffffff; margin: 8px 0; line-height: 1.5;"><strong>PowerBI Portfolio:</strong> <a style="color: #81d4b0; font-weight: bold; text-decoration: underline;" href="https://mavenshowcase.com/profile/7811b340-80c1-70f6-1757-623aa9c13824" target="_blank" rel="noopener noreferrer">View My PowerBI Projects ↗</a></p>
-            <p style="color: #ffffff; margin: 8px 0; line-height: 1.5;"><strong>Location:</strong> Pune, Maharashtra, India</p>
-          </div>
-        </div>
-      </div>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+
+
 
       <!-- Certifications -->
       <div class="section-gap" style="font-family: Arial, sans-serif; background: #f4f8fa; padding: 25px; border-radius: 12px;">
@@ -130,11 +180,9 @@
           </div>
           <div style="background: #ffffff; padding: 18px; border-left: 5px solid #9b59b6; border-radius: 10px; flex: 1 1 220px;">
             <h3 style="color: #092b40;">Micro-Certifications</h3>
-            <p>Welcome to ServiceNow</p>
             <p>Platform Analytics (PA) Fundamentals</p>
             <p>Automated Test Framework (ATF)</p>
             <p>Agentic AI Executive</p>
-            <p>Agentic AI</p>
             <p>CMDB Health</p>
           </div>
           <div style="background: #ffffff; padding: 18px; border-left: 5px solid #e67e22; border-radius: 10px; flex: 1 1 220px;">
@@ -174,7 +222,7 @@
           </div>
           <div style="background: #ffffff; padding: 18px; border-left: 5px solid #9b59b6; border-radius: 10px; flex: 1 1 190px;">
             <h3 style="color: #092b40;">Capgemini</h3>
-            <p style="color: #16866b;"><strong>Business Analyst / Consultant</strong></p>
+            <p style="color: #16866b;"><strong>Consultant / Business Analyst</strong></p>
             <p style="color: #64748b;">Jun 2018 - Dec 2021 (3 Years 6 Months)</p>
             <p>ServiceNow ITSM</p>
             <p>Power BI Dashboard Design &amp; Development</p>
@@ -328,6 +376,11 @@
           </div>
         </div>
       </div>
+      </div>
+      <div style="font-family: Arial,sans-serif; background: #092b40; color: #ffffff; padding: 22px; border-radius: 10px; border-left: 5px solid #81d4b0;">
+        <h3 style="color: #81d4b0; margin-top: 0;">Let's Connect &amp; Collaborate</h3>
+        <p style="color: #ffffff; font-size: 14px; line-height: 1.7; margin-bottom: 0;">Interested in discussing ServiceNow functional consulting, business process transformation, solution design, or analytics? Let's connect to explore ideas, share knowledge, and discuss potential opportunities.</p>
+      </div>
     </section>
 
     <!-- TAB 2: Consulting Overview -->
@@ -348,26 +401,26 @@
           <div style="background: #ffffff; padding: 22px; border-radius: 10px; border-left: 5px solid #27ae60; flex: 1 1 240px;">
             <h3 style="color: #092b40;">ITSM Process Transformation</h3>
             <p>Incident, Problem, Change, Request and SLA process optimization.</p>
-            <p style="color: #16866b;"><strong>Focus:</strong> Process Design</p>
-            <p style="color: #64748b;">Demo: Incident Lifecycle</p>
+            <p style="color: #092b40;">Process Design</p>
+            <p style="color: #092b40;">Incident Lifecycle</p>
           </div>
           <div style="background: #ffffff; padding: 22px; border-radius: 10px; border-left: 5px solid #3498db; flex: 1 1 240px;">
             <h3 style="color: #092b40;">Workplace Service Delivery</h3>
             <p>Workplace reservations, indoor mapping, location management and service requests.</p>
-            <p style="color: #16866b;"><strong>Focus:</strong> Employee Experience</p>
-            <p style="color: #64748b;">Demo: Workplace Reservation</p>
+            <p style="color: #092b40;">Employee Experience</p>
+            <p style="color: #092b40;">Workplace Reservation</p>
           </div>
           <div style="background: #ffffff; padding: 22px; border-radius: 10px; border-left: 5px solid #9b59b6; flex: 1 1 240px;">
             <h3 style="color: #092b40;">HRSD &amp; EDM</h3>
             <p>HR case management, employee journeys, HR services and document management.</p>
-            <p style="color: #16866b;"><strong>Focus:</strong> HR Transformation</p>
-            <p style="color: #64748b;">Demo: Employee Onboarding and Employee Document Management</p>
+            <p style="color: #092b40;">HR Transformation</p>
+            <p style="color: #092b40;">Employee Onboarding and Employee Document Management</p>
           </div>
           <div style="background: #ffffff; padding: 22px; border-radius: 10px; border-left: 5px solid #e67e22; flex: 1 1 240px;">
             <h3 style="color: #092b40;">Reporting &amp; Analytics</h3>
             <p>ServiceNow Performance Analytics (PA), Microsoft Power BI reporting, KPI dashboards, and business insights.</p>
-            <p style="color: #16866b;"><strong>Focus:</strong> Data-Driven Decision Making</p>
-            <p style="color: #64748b;">Demo: Executive KPI Dashboard</p>
+            <p style="color: #092b40;">Data-Driven Decision Making</p>
+            <p style="color: #092b40;">Executive KPI Dashboard</p>
           </div>
         </div>
       </div>
@@ -383,7 +436,7 @@
             <p>Assignment and escalation</p>
             <p>SLA configuration</p>
             <p>Operational reporting</p>
-            <p style="color: #16866b;"><strong>Demo:</strong> Incident Management</p>
+            <p style="color: #16866b;"><strong>Focus:</strong> Incident Management</p>
           </div>
           <div style="background: #ffffff; padding: 18px; border-left: 5px solid #e67e22; border-radius: 10px; flex: 1 1 190px;">
             <h3 style="color: #092b40;">Automated Test Framework</h3>
@@ -391,7 +444,7 @@
             <p>Automated functional testing</p>
             <p>Regression testing</p>
             <p>Test execution results</p>
-            <p style="color: #16866b;"><strong>Demo:</strong> Incident ATF Suite</p>
+            <p style="color: #16866b;"><strong>Focus:</strong> Incident ATF Suite</p>
           </div>
           <div style="background: #ffffff; padding: 18px; border-left: 5px solid #3498db; border-radius: 10px; flex: 1 1 190px;">
             <h3 style="color: #092b40;">Performance Analytics</h3>
@@ -399,7 +452,7 @@
             <p>Indicator configuration</p>
             <p>Trend analysis</p>
             <p>Executive dashboards</p>
-            <p style="color: #16866b;"><strong>Demo:</strong> ITSM KPI Dashboard</p>
+            <p style="color: #16866b;"><strong>Focus:</strong> ITSM KPI Dashboard</p>
           </div>
           <div style="background: #ffffff; padding: 18px; border-left: 5px solid #16a085; border-radius: 10px; flex: 1 1 190px;">
             <h3 style="color: #092b40;">Workplace Service Delivery</h3>
@@ -407,7 +460,7 @@
             <p>Indoor mapping</p>
             <p>Location management</p>
             <p>Workplace service requests</p>
-            <p style="color: #16866b;"><strong>Demo:</strong> Workplace Reservation</p>
+            <p style="color: #16866b;"><strong>Focus:</strong> Workplace Reservation</p>
           </div>
           <div style="background: #ffffff; padding: 18px; border-left: 5px solid #9b59b6; border-radius: 10px; flex: 1 1 190px;">
             <h3 style="color: #092b40;">HRSD &amp; EDM</h3>
@@ -415,7 +468,7 @@
             <p>Employee services</p>
             <p>Employee document management</p>
             <p>Employee onboarding workflows</p>
-            <p style="color: #16866b;"><strong>Demo:</strong> Employee Onboarding and Employee Document Management</p>
+            <p style="color: #16866b;"><strong>Focus:</strong> Employee Onboarding and Employee Document Management</p>
           </div>
           <div style="background: #ffffff; padding: 18px; border-left: 5px solid #f2c811; border-radius: 10px; flex: 1 1 190px;">
             <h3 style="color: #092b40;">Microsoft Power BI</h3>
@@ -423,9 +476,13 @@
             <p>Data modeling</p>
             <p>Interactive reporting</p>
             <p>Business visualization</p>
-            <p style="color: #16866b;"><strong>Demo:</strong> Executive KPI Dashboard</p>
+            <p style="color: #16866b;"><strong>Focus:</strong> Executive KPI Dashboard</p>
           </div>
         </div>
+      </div>
+      <div style="font-family: Arial,sans-serif; background: #092b40; color: #ffffff; padding: 22px; border-radius: 10px; border-left: 5px solid #81d4b0;">
+        <h3 style="color: #81d4b0; margin-top: 0;">Explore My ServiceNow Solutions</h3>
+        <p style="color: #ffffff; font-size: 14px; line-height: 1.7; margin-bottom: 0;">Explore my functional consulting approach across ITSM, Workplace Service Delivery, HRSD &amp; EDM, Platform Analytics, Microsoft Power BI, and Solution Architecture. Solution walkthroughs, configuration examples, and reporting demonstrations are available upon request.</p>
       </div>
     </section>
 
@@ -781,7 +838,186 @@
       </div>
     </section>
 
-    <!-- TAB 6: Solution Architecture -->
+        <!-- TAB 6: Reporting & Analytics -->
+    <section id="reporting" class="tab-panel" role="tabpanel">
+      <!-- Banner -->
+      <div style="font-family: Arial,sans-serif; background: #092b40; color: #ffffff; padding: 35px; border-radius: 12px;">
+        <p style="color: #81d4b0; font-size: 13px; letter-spacing: 2px;">BUSINESS INTELLIGENCE &amp; ANALYTICS</p>
+        <h1 style="color: #ffffff; font-size: 30px;">Reporting, Analytics &amp; Business Intelligence</h1>
+        <p style="color: #d7e8ef; font-size: 16px; line-height: 1.7;">Transforming operational data into actionable business insights through ServiceNow Reporting, Platform Analytics, Microsoft Power BI, and Microsoft Fabric data solutions.</p>
+        <div style="background: #16445a; padding: 15px; border-left: 4px solid #81d4b0; border-radius: 5px; margin-top: 20px;">ServiceNow Reporting | Platform Analytics | Microsoft Power BI | Microsoft Fabric | KPI Dashboards | Business Intelligence</div>
+      </div>
+
+      <!-- Reporting & Business Intelligence Capabilities -->
+      <div style="font-family: Arial,sans-serif; background: #f4f8fa; padding: 25px; border-radius: 12px;">
+        <h2 style="color: #092b40;">Reporting &amp; Business Intelligence Capabilities</h2>
+        <p style="color: #64748b;">Designing business-focused reporting solutions through data analysis, visualization, KPI monitoring, and analytics architecture.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; align-items: stretch;"><!-- SERVICENOW REPORTING -->
+        <div style="background: #ffffff; padding: 18px; border-left: 5px solid #27ae60; border-radius: 10px; flex: 1 1 190px;">
+        <h3 style="color: #092b40;">ServiceNow Reporting</h3>
+        <p>Operational Reports</p>
+        <p>Incident &amp; SLA Reporting</p>
+        <p>Trend Analysis</p>
+        <p>Data Visualizations</p>
+        <p>Scheduled Reporting</p>
+        </div>
+
+        <!-- PLATFORM ANALYTICS -->
+      <div style="background: #ffffff; padding: 18px; border-left: 5px solid #3498db; border-radius: 10px; flex: 1 1 190px;">
+        <h3 style="color: #092b40;">Platform Analytics</h3>
+        <p>KPI Definition</p>
+        <p>Indicator Configuration</p>
+        <p>Breakdowns &amp; Indicators</p>
+        <p>Historical Trend Analysis</p>
+        <p>Executive Dashboards</p>
+      </div>
+
+      <!-- POWER BI -->
+      <div style="background: #ffffff; padding: 18px; border-left: 5px solid #f2c811; border-radius: 10px; flex: 1 1 190px;">
+        <h3 style="color: #092b40;">Microsoft Power BI</h3>
+        <p>Dashboard Design</p>
+        <p>Interactive Reports</p>
+        <p>Power Query</p>
+        <p>DAX Measures</p>
+        <p>Data Visualization</p>
+      </div>
+
+
+      <!-- MICROSOFT FABRIC -->
+      <div style="background: #ffffff; padding: 18px; border-left: 5px solid #9b59b6; border-radius: 10px; flex: 1 1 190px;">
+        <h3 style="color: #092b40;">Microsoft Fabric</h3>
+        <p>Data Architecture</p>
+        <p>Data Integration</p>
+        <p>Lakehouse &amp; Warehouse Concepts</p>
+        <p>Data Transformation</p>
+        <p>Semantic Modeling</p>
+      </div>
+
+
+      <!-- KPI DASHBOARDS -->
+      <div style="background: #ffffff; padding: 18px; border-left: 5px solid #16a085; border-radius: 10px; flex: 1 1 190px;">
+        <h3 style="color: #092b40;">Stakeholder Dashboards</h3>
+        <p>Executive KPI Dashboards</p>
+
+        <p>Operational Performance</p>
+
+        <p>SLA Compliance</p>
+
+        <p>Business Impact Analysis</p>
+
+        <p>Management Reporting</p>
+
+      </div>
+
+      <!-- DATA ANALYSIS -->
+
+      <div style="background: #ffffff; padding: 18px; border-left: 5px solid #e67e22; border-radius: 10px; flex: 1 1 190px;">
+
+        <h3 style="color: #092b40;">Data Analysis &amp; Modeling</h3>
+
+        <p>Data Preparation</p>
+
+        <p>SQL Queries</p>
+
+        <p>Data Relationships</p>
+
+        <p>Data Quality Validation</p>
+
+        <p>Business Metrics</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+      <!-- Analytics Consulting & Solution Demonstrations -->
+    
+      <div style="font-family: Arial,sans-serif; background: #f4f8fa; padding: 25px; border-radius: 12px;">
+
+        <h2 style="color: #092b40;">Analytics Consulting &amp; Solution Demonstrations</h2>
+
+        <p style="color: #64748b;">Delivering reporting and analytics solutions through stakeholder requirements, data architecture, dashboard design, validation, and continuous improvement.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; align-items: stretch;"><!-- BUSINESS ANALYSIS -->
+<div style="background: #ffffff; padding: 18px; border-left: 5px solid #27ae60; border-radius: 10px; flex: 1 1 190px;">
+<h3 style="color: #092b40;">Reporting Requirements</h3>
+<p>Stakeholder Workshops</p>
+<p>Reporting Requirements</p>
+<p>KPI Identification</p>
+<p>Business Metrics Definition</p>
+<p style="color: #16866b;"><strong>Focus:</strong> Business Alignment</p>
+</div>
+<!-- DATA ARCHITECTURE -->
+<div style="background: #ffffff; padding: 18px; border-left: 5px solid #3498db; border-radius: 10px; flex: 1 1 190px;">
+<h3 style="color: #092b40;">Data Architecture &amp; Design</h3>
+<p>Data Source Assessment</p>
+<p>Data Modeling</p>
+<p>Microsoft Fabric Architecture</p>
+<p>Data Transformation</p>
+<p style="color: #16866b;"><strong>Focus:</strong> Reliable Data Foundations</p>
+</div>
+<!-- DASHBOARD DESIGN -->
+<div style="background: #ffffff; padding: 18px; border-left: 5px solid #9b59b6; border-radius: 10px; flex: 1 1 190px;">
+<h3 style="color: #092b40;">Dashboard Development</h3>
+<p>Power BI Report Development</p>
+<p>Platform Analytics Dashboards</p>
+<p>Interactive Visualizations</p>
+<p>Executive Reporting</p>
+<p style="color: #16866b;"><strong>Focus:</strong> Actionable Business Insights</p>
+</div>
+<!-- INTEGRATION -->
+<div style="background: #ffffff; padding: 18px; border-left: 5px solid #16a085; border-radius: 10px; flex: 1 1 190px;">
+<h3 style="color: #092b40;">Data Integration</h3>
+<p>ServiceNow Data Extraction</p>
+<p>REST API Integration</p>
+<p>Power Query Transformation</p>
+<p>Refresh &amp; Data Pipelines</p>
+<p style="color: #16866b;"><strong>Focus:</strong> Connected Reporting Solutions</p>
+</div>
+<!-- VALIDATION -->
+<div style="background: #ffffff; padding: 18px; border-left: 5px solid #f2c811; border-radius: 10px; flex: 1 1 190px;">
+<h3 style="color: #092b40;">Reporting Validation</h3>
+<p>Data Reconciliation</p>
+<p>KPI Accuracy Validation</p>
+<p>Dashboard UAT</p>
+<p>Performance Optimization</p>
+<p style="color: #16866b;"><strong>Focus:</strong> Data Accuracy &amp; Reliability</p>
+</div>
+<!-- BUSINESS INSIGHTS -->
+<div style="background: #ffffff; padding: 18px; border-left: 5px solid #e67e22; border-radius: 10px; flex: 1 1 190px;">
+<h3 style="color: #092b40;">Business Insights</h3>
+<p>Operational Trends</p>
+        <p>SLA Performance Analysis</p>
+
+        <p>Incident Volume Analysis</p>
+
+        <p>Continuous Improvement</p>
+
+        <p style="color: #16866b;"><strong>Focus:</strong> Data-Driven Decisions</p>
+
+      </div>
+
+    </div>
+
+    <!-- DEMONSTRATION BANNER -->
+
+    <div style="background: #092b40; color: #ffffff; padding: 22px; border-radius: 10px; margin-top: 25px; border-left: 5px solid #81d4b0;">
+
+      <h3 style="color: #81d4b0;">Reporting &amp; Analytics Demonstrations</h3>
+
+      <p style="color: #ffffff; line-height: 1.7;">ServiceNow operational reports, Platform Analytics dashboards, Power BI visualizations, Microsoft Fabric data modeling approaches, and executive reporting solutions can be presented upon request.</p>
+
+    </div>
+
+  </div>
+
+
+
+
+    </section>
+
+
+    <!-- TAB 7: Solution Architecture -->
     <section id="architecture" class="tab-panel" role="tabpanel">
       <!-- Banner -->
       <div style="font-family: Arial, sans-serif; background: #092b40; color: #ffffff; padding: 35px; border-radius: 12px;">
@@ -891,6 +1127,9 @@
         </div>
       </div>
     </section>
+
+
+
   </main>
 
   <!-- Tab Switching Logic -->
